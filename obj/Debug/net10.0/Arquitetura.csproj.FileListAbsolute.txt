@@ -1,0 +1,14 @@
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\bin\Debug\net10.0\Arquitetura.exe
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\bin\Debug\net10.0\Arquitetura.deps.json
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\bin\Debug\net10.0\Arquitetura.runtimeconfig.json
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\bin\Debug\net10.0\Arquitetura.dll
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\bin\Debug\net10.0\Arquitetura.pdb
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.AssemblyInfoInputs.cache
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.AssemblyInfo.cs
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.csproj.CoreCompileInputs.cache
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.dll
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\refint\Arquitetura.dll
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.pdb
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\Arquitetura.genruntimeconfig.cache
+C:\Users\David\Documents\coding\dotnet\trabs\Arquitetura\obj\Debug\net10.0\ref\Arquitetura.dll
